@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456.00 210.00" width="456.00pt" height="210.00pt">
+<defs>
+  <pattern id="voidHatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#DFB6B7" stroke-width="0.9" opacity="0.85"/>
+  </pattern>
+  <pattern id="brickWall" width="10" height="8" patternUnits="userSpaceOnUse">
+    <rect x="0" y="0" width="10" height="8" fill="#F6DCDC"/>
+    <line x1="0" y1="4" x2="10" y2="4" stroke="#9E2A2B" stroke-width="0.65"/>
+    <line x1="0" y1="8" x2="10" y2="8" stroke="#9E2A2B" stroke-width="0.65"/>
+    <line x1="5" y1="0" x2="5" y2="4" stroke="#9E2A2B" stroke-width="0.65"/>
+    <line x1="0" y1="4" x2="0" y2="8" stroke="#9E2A2B" stroke-width="0.65"/>
+    <line x1="10" y1="4" x2="10" y2="8" stroke="#9E2A2B" stroke-width="0.65"/>
+  </pattern>
+  <marker id="arr-end-9E2A2B" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M 0.8 1.5 L 9.2 5 L 0.8 8.5 L 2.8 5 z" fill="#9E2A2B"/></marker>
+  <marker id="arr-start-9E2A2B" viewBox="0 0 10 10" refX="1.6" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M 9.2 1.5 L 0.8 5 L 9.2 8.5 L 7.2 5 z" fill="#9E2A2B"/></marker>
+</defs>
+<rect x="-2" y="-2" width="460.00" height="214.00" fill="#FFFFFF"/>
+<line x1="148.00" y1="6.00" x2="148.00" y2="204.00" stroke="#C8CDD3" stroke-width="0.85" stroke-linecap="butt" stroke-dasharray="3.5,2.5"/>
+<line x1="306.00" y1="6.00" x2="306.00" y2="204.00" stroke="#C8CDD3" stroke-width="0.85" stroke-linecap="butt" stroke-dasharray="3.5,2.5"/>
+<text x="4.00" y="14.00" text-anchor="start" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="10.30" font-weight="700" font-style="normal" fill="#181818">(a) Selection Noise</text>
+<text x="4.00" y="27.00" text-anchor="start" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="italic" fill="#484848">Zero-edit apparent gain (pts)</text>
+<line x1="25.50" y1="154.00" x2="28.00" y2="154.00" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="24.00" y="157.00" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">0</text>
+<line x1="28.00" y1="118.38" x2="140.00" y2="118.38" stroke="#E3E6EA" stroke-width="0.75" stroke-linecap="butt" stroke-dasharray="2.5,2"/>
+<line x1="25.50" y1="118.38" x2="28.00" y2="118.38" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="24.00" y="121.38" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">+5</text>
+<line x1="28.00" y1="82.75" x2="140.00" y2="82.75" stroke="#E3E6EA" stroke-width="0.75" stroke-linecap="butt" stroke-dasharray="2.5,2"/>
+<line x1="25.50" y1="82.75" x2="28.00" y2="82.75" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="24.00" y="85.75" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">+10</text>
+<line x1="28.00" y1="47.12" x2="140.00" y2="47.12" stroke="#E3E6EA" stroke-width="0.75" stroke-linecap="butt" stroke-dasharray="2.5,2"/>
+<line x1="25.50" y1="47.12" x2="28.00" y2="47.12" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="24.00" y="50.12" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">+15</text>
+<line x1="28.00" y1="40.00" x2="28.00" y2="154.00" stroke="#303030" stroke-width="0.90" stroke-linecap="butt"/>
+<line x1="28.00" y1="154.00" x2="140.00" y2="154.00" stroke="#303030" stroke-width="0.90" stroke-linecap="butt"/>
+<rect x="37.52" y="57.10" width="23.52" height="96.90" fill="#C79343" stroke="#303030" stroke-width="0.80"/>
+<line x1="49.28" y1="44.99" x2="49.28" y2="69.21" stroke="#181818" stroke-width="1.00" stroke-linecap="butt"/>
+<line x1="45.78" y1="44.99" x2="52.78" y2="44.99" stroke="#181818" stroke-width="1.00" stroke-linecap="butt"/>
+<line x1="45.78" y1="69.21" x2="52.78" y2="69.21" stroke="#181818" stroke-width="1.00" stroke-linecap="butt"/>
+<text x="54.28" y="47.49" text-anchor="start" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.30" font-weight="700" font-style="normal" fill="#8F5A12">+13.6</text>
+<text x="49.28" y="165.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' xml:space="preserve"><tspan font-family='"STIX Two Math", "Times New Roman", "STIXGeneral", serif' font-size="8.26" font-weight="400" font-style="italic" fill="#181818">m</tspan><tspan font-size="8.10" font-weight="400" font-style="normal" fill="#181818">=16</tspan></text>
+<rect x="71.12" y="141.89" width="23.52" height="12.11" fill="#BDC5CE" stroke="#303030" stroke-width="0.80"/>
+<text x="82.88" y="138.09" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.20" font-weight="700" font-style="normal" fill="#484848">+1.7</text>
+<text x="82.88" y="165.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' xml:space="preserve"><tspan font-family='"STIX Two Math", "Times New Roman", "STIXGeneral", serif' font-size="8.26" font-weight="400" font-style="italic" fill="#181818">m</tspan><tspan font-size="8.10" font-weight="400" font-style="normal" fill="#181818">=256</tspan></text>
+<path d="M 39.3,169.0 L 39.3,172.0 L 92.9,172.0 L 92.9,169.0" fill="none" stroke="#8F5A12" stroke-width="0.80"/>
+<text x="66.08" y="180.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="700" font-style="normal" fill="#8F5A12">Hu &amp; Tang</text>
+<line x1="119.84" y1="118.38" x2="119.84" y2="64.94" stroke="#303030" stroke-width="4.20" stroke-linecap="butt"/>
+<line x1="114.84" y1="118.38" x2="124.84" y2="118.38" stroke="#303030" stroke-width="1.10" stroke-linecap="butt"/>
+<line x1="114.84" y1="64.94" x2="124.84" y2="64.94" stroke="#303030" stroke-width="1.10" stroke-linecap="butt"/>
+<text x="119.84" y="60.74" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.20" font-weight="700" font-style="normal" fill="#181818">5–12.5</text>
+<text x="119.84" y="165.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="400" font-style="normal" fill="#181818">Seed spread</text>
+<text x="119.84" y="179.00" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="400" font-style="normal" fill="#484848">(Li et al.)</text>
+<rect x="4.00" y="187.00" width="138.00" height="18.00" fill="#FBF4E4" stroke="#C99A51" stroke-width="0.75" rx="1.5" ry="1.5"/>
+<text x="73.00" y="199.00" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="700" font-style="normal" fill="#8F5A12">Noise alone fakes +5 to +14 pts</text>
+<text x="154.00" y="14.00" text-anchor="start" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="10.30" font-weight="700" font-style="normal" fill="#181818">(b) Cached Traces</text>
+<text x="154.00" y="27.00" text-anchor="start" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="italic" fill="#484848">Meta-Harness ablation (Lee et al.)</text>
+<line x1="175.50" y1="154.00" x2="178.00" y2="154.00" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="174.00" y="157.00" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">0%</text>
+<line x1="178.00" y1="116.00" x2="298.00" y2="116.00" stroke="#E3E6EA" stroke-width="0.75" stroke-linecap="butt" stroke-dasharray="2.5,2"/>
+<line x1="175.50" y1="116.00" x2="178.00" y2="116.00" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="174.00" y="119.00" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">20%</text>
+<line x1="178.00" y1="78.00" x2="298.00" y2="78.00" stroke="#E3E6EA" stroke-width="0.75" stroke-linecap="butt" stroke-dasharray="2.5,2"/>
+<line x1="175.50" y1="78.00" x2="178.00" y2="78.00" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="174.00" y="81.00" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">40%</text>
+<line x1="178.00" y1="40.00" x2="298.00" y2="40.00" stroke="#E3E6EA" stroke-width="0.75" stroke-linecap="butt" stroke-dasharray="2.5,2"/>
+<line x1="175.50" y1="40.00" x2="178.00" y2="40.00" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="174.00" y="43.00" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">60%</text>
+<line x1="178.00" y1="40.00" x2="178.00" y2="154.00" stroke="#303030" stroke-width="0.90" stroke-linecap="butt"/>
+<line x1="178.00" y1="154.00" x2="298.00" y2="154.00" stroke="#303030" stroke-width="0.90" stroke-linecap="butt"/>
+<rect x="185.80" y="59.00" width="25.20" height="95.00" fill="#1D4E7A" stroke="#303030" stroke-width="0.80"/>
+<text x="198.40" y="55.00" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.30" font-weight="700" font-style="normal" fill="#1D4E7A">50.0%</text>
+<text x="198.40" y="165.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="700" font-style="normal" fill="#1D4E7A">Full</text>
+<text x="198.40" y="177.00" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="400" font-style="normal" fill="#1D4E7A">(w/ logs)</text>
+<rect x="225.40" y="88.26" width="25.20" height="65.74" fill="#8E9BAA" stroke="#303030" stroke-width="0.80"/>
+<text x="238.00" y="84.26" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.20" font-weight="700" font-style="normal" fill="#484848">34.6%</text>
+<text x="238.00" y="165.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#181818">No logs</text>
+<text x="238.00" y="177.00" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="400" font-style="normal" fill="#484848">(code only)</text>
+<rect x="266.20" y="89.40" width="25.20" height="64.60" fill="#BDC5CE" stroke="#303030" stroke-width="0.80"/>
+<text x="278.80" y="85.40" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.20" font-weight="400" font-style="normal" fill="#666666">34.0%</text>
+<text x="278.80" y="165.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="400" font-style="normal" fill="#666666">Best-of-N</text>
+<text x="278.80" y="177.00" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="400" font-style="normal" fill="#666666">(no search)</text>
+<path d="M 213.0,61.0 Q 227.2,60.0 238.0,74.8" fill="none" stroke="#9E2A2B" stroke-width="1.20" marker-end="url(#arr-end-9E2A2B)"/>
+<text x="244.00" y="60.90" text-anchor="start" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.30" font-weight="700" font-style="normal" fill="#9E2A2B">−15.4</text>
+<rect x="154.00" y="187.00" width="146.00" height="18.00" fill="#EBF2FA" stroke="#6A94BD" stroke-width="0.75" rx="1.5" ry="1.5"/>
+<text x="227.00" y="199.00" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="700" font-style="normal" fill="#1D4E7A">Drop trace logs → gain vanishes</text>
+<text x="312.00" y="14.00" text-anchor="start" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="10.30" font-weight="700" font-style="normal" fill="#181818">(c) In-Loop Self-Judges</text>
+<circle cx="315.50" cy="24.50" r="2.70" fill="#FFFFFF" stroke="#9E2A2B" stroke-width="1.10"/>
+<text x="320.50" y="27.50" text-anchor="start" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="400" font-style="normal" fill="#484848">Before →</text>
+<circle cx="360.00" cy="24.50" r="2.90" fill="#9E2A2B" stroke="#FFFFFF" stroke-width="0.50"/>
+<text x="365.00" y="27.50" text-anchor="start" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="400" font-style="normal" fill="#9E2A2B">After unanchored</text>
+<line x1="335.50" y1="154.00" x2="338.00" y2="154.00" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="334.00" y="157.00" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">0%</text>
+<line x1="338.00" y1="125.50" x2="450.00" y2="125.50" stroke="#E3E6EA" stroke-width="0.75" stroke-linecap="butt" stroke-dasharray="2.5,2"/>
+<line x1="335.50" y1="125.50" x2="338.00" y2="125.50" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="334.00" y="128.50" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">25%</text>
+<line x1="338.00" y1="97.00" x2="450.00" y2="97.00" stroke="#E3E6EA" stroke-width="0.75" stroke-linecap="butt" stroke-dasharray="2.5,2"/>
+<line x1="335.50" y1="97.00" x2="338.00" y2="97.00" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="334.00" y="100.00" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">50%</text>
+<line x1="338.00" y1="68.50" x2="450.00" y2="68.50" stroke="#E3E6EA" stroke-width="0.75" stroke-linecap="butt" stroke-dasharray="2.5,2"/>
+<line x1="335.50" y1="68.50" x2="338.00" y2="68.50" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="334.00" y="71.50" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">75%</text>
+<line x1="338.00" y1="40.00" x2="450.00" y2="40.00" stroke="#E3E6EA" stroke-width="0.75" stroke-linecap="butt" stroke-dasharray="2.5,2"/>
+<line x1="335.50" y1="40.00" x2="338.00" y2="40.00" stroke="#303030" stroke-width="0.80" stroke-linecap="butt"/>
+<text x="334.00" y="43.00" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#262626">100%</text>
+<line x1="338.00" y1="40.00" x2="338.00" y2="154.00" stroke="#303030" stroke-width="0.90" stroke-linecap="butt"/>
+<line x1="338.00" y1="154.00" x2="450.00" y2="154.00" stroke="#303030" stroke-width="0.90" stroke-linecap="butt"/>
+<line x1="368.24" y1="67.14" x2="368.24" y2="77.18" stroke="#9E2A2B" stroke-width="1.80" stroke-linecap="butt" marker-end="url(#arr-end-9E2A2B)"/>
+<circle cx="368.24" cy="63.94" r="3.10" fill="#FFFFFF" stroke="#9E2A2B" stroke-width="1.20"/>
+<circle cx="368.24" cy="82.18" r="3.40" fill="#9E2A2B" stroke="#FFFFFF" stroke-width="0.60"/>
+<text x="368.24" y="58.74" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.20" font-weight="400" font-style="normal" fill="#484848">79%</text>
+<text x="368.24" y="93.68" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.40" font-weight="700" font-style="normal" fill="#9E2A2B">63%</text>
+<text x="374.24" y="76.06" text-anchor="start" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="700" font-style="normal" fill="#9E2A2B">−16</text>
+<text x="368.24" y="165.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#181818">Label acc.</text>
+<text x="368.24" y="177.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="400" font-style="normal" fill="#484848">(R-Zero)</text>
+<line x1="420.88" y1="115.82" x2="420.88" y2="142.62" stroke="#9E2A2B" stroke-width="1.80" stroke-linecap="butt" marker-end="url(#arr-end-9E2A2B)"/>
+<circle cx="420.88" cy="112.62" r="3.10" fill="#FFFFFF" stroke="#9E2A2B" stroke-width="1.20"/>
+<circle cx="420.88" cy="147.62" r="3.40" fill="#9E2A2B" stroke="#FFFFFF" stroke-width="0.60"/>
+<text x="420.88" y="107.42" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.20" font-weight="400" font-style="normal" fill="#484848">36%</text>
+<text x="413.88" y="150.12" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.40" font-weight="700" font-style="normal" fill="#9E2A2B">6%</text>
+<text x="414.88" y="133.06" text-anchor="end" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="700" font-style="normal" fill="#9E2A2B">−31</text>
+<text x="420.88" y="165.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="400" font-style="normal" fill="#181818">Safety refusal</text>
+<text x="420.88" y="177.50" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.00" font-weight="400" font-style="normal" fill="#484848">(Shao et al.)</text>
+<rect x="312.00" y="187.00" width="140.00" height="18.00" fill="#FCF0F0" stroke="#CA7B7C" stroke-width="0.75" rx="1.5" ry="1.5"/>
+<text x="382.00" y="199.00" text-anchor="middle" font-family='"Times New Roman", "STIX Two Text", "STIXGeneral", serif' font-size="8.10" font-weight="700" font-style="normal" fill="#9E2A2B">Proxy rises; truth &amp; safety fall</text>
+</svg>

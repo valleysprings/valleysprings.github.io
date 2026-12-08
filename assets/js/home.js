@@ -276,6 +276,7 @@ function createPublicationElement(publication, shouldShowYear, showIndex = false
 function createTitleLinks(links) {
   const entries = [
     ["paper", links.paper],
+    ["blog", links.blog],
     ["repo", links.repo]
   ].filter(([, href]) => href);
 
@@ -288,13 +289,17 @@ function createTitleLinks(links) {
     const link = document.createElement("a");
     link.href = href;
     link.className = "pub-icon-link";
-    link.title = label === "repo" ? "Repository" : "Paper";
+    link.title = label === "repo" ? "Repository" : label === "blog" ? "Blog Preview" : "Paper";
     link.setAttribute("aria-label", link.title);
-    link.innerHTML = label === "repo" ? githubIcon() : paperIcon();
+    link.innerHTML = label === "repo" ? githubIcon() : label === "blog" ? blogIcon() : paperIcon();
     wrap.appendChild(link);
   });
 
   return wrap;
+}
+
+function blogIcon() {
+  return "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 9h-3.1a15.3 15.3 0 0 0-1.2-5.1A8.03 8.03 0 0 1 18.9 11ZM12 4.1c.9 1.2 1.7 3.7 1.9 6.9h-3.8c.2-3.2 1-5.7 1.9-6.9ZM4.1 13h3.1c.1 1.9.5 3.7 1.2 5.1A8.03 8.03 0 0 1 4.1 13Zm3.1-2H4.1a8.03 8.03 0 0 1 4.3-5.1A15.3 15.3 0 0 0 7.2 11Zm4.8 8.9c-.9-1.2-1.7-3.7-1.9-6.9h3.8c-.2 3.2-1 5.7-1.9 6.9Zm2.6-1.8c.7-1.4 1.1-3.2 1.2-5.1h3.1a8.03 8.03 0 0 1-4.3 5.1Z\"/></svg>";
 }
 
 function paperIcon() {
